@@ -2,7 +2,7 @@
  
 **The electronic CMR, filled in and signed on the phone. From delivery to invoice, on the same day.**
  
-Prototype built by team **ARCAMx** in **Dare2Become**, a startup and entrepreneurship program organized by Dare.Gen (Sept–Dec 2026).
+Prototype built by team **ARCAMx** in **Dare2Become**, a startup and entrepreneurship program organized by Dare.Gen (Oct–Dec 2026).
  
 🔗 **Live demo:** https://facturcmr.vercel.app · driver app code: `ION123`
  
@@ -176,13 +176,6 @@ The planned PostgreSQL schema has 12 tables built around the trip and its eCMR:
  
 The most important lesson: **talk to customers before you build.** We started the prototype after too few interviews, so we still didn't know whether transport companies would pay for it or even needed it. Market research is not a step you can skip.
  
-## Team
- 
-**ARCAMx**: Carla Reithofer (team lead), Răzvan Călimoceanu, Alexia-Christina Urzică, Maria-Ștefania Niță, Ioan-Alexandru Arsenoaia.
- 
-**Carla Reithofer:** identified the initial problem, wrote the Product Brief, built the prototype, designed the data model and the platform structure (web dashboard + driver app), developed the business plan and coordinated the team.
- 
-Thanks to Dare.Gen and to our mentors **Robert Hangu** and **Dan Ciorăscu**.
  
 Built with the help of Claude (Anthropic).
  
