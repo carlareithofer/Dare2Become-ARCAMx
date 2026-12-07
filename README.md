@@ -14,6 +14,7 @@ Prototype built by team **ARCAMx** in **Dare2Become**, a startup and entrepreneu
 - [The problem](#the-problem)
 - [The solution](#the-solution)
 - [How it works](#how-it-works)
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Try the live demo](#try-the-live-demo)
 - [Tech stack](#tech-stack)
@@ -21,7 +22,6 @@ Prototype built by team **ARCAMx** in **Dare2Become**, a startup and entrepreneu
 - [Data model](#data-model)
 - [Business model](#business-model)
 - [What we learned](#what-we-learned)
-- [Team](#team)
  
 ---
  
@@ -68,6 +68,23 @@ Company sees the completed eCMR instantly and approves it for invoicing
 Each signature is saved with the signer's name, time, GPS location and a fingerprint (SHA-256 hash) of the document.
  
 Trip statuses: **Planned → In progress → Loaded → Delivered → Invoiced**.
+ 
+## Screenshots
+ 
+### Driver app
+From the trip list to the consignee's signature, on the phone.
+ 
+![Driver app: my trips, trip details, delivery remarks and the consignee's signature](docs/screenshots/driver-app.png)
+ 
+### Company dashboard
+All trips and their eCMRs, with status filters and indicators.
+ 
+![Company dashboard with the trip list](docs/screenshots/dashboard.png)
+ 
+### Trip details and the eCMR
+The completed eCMR with signatures, delivery remarks and approval for invoicing.
+ 
+![Trip details with the completed eCMR](docs/screenshots/trip-ecmr.png)
  
 ## Features
  
@@ -175,7 +192,6 @@ The planned PostgreSQL schema has 12 tables built around the trip and its eCMR:
 ## What we learned
  
 The most important lesson: **talk to customers before you build.** We started the prototype after too few interviews, so we still didn't know whether transport companies would pay for it or even needed it. Market research is not a step you can skip.
- 
  
 Built with the help of Claude (Anthropic).
  
